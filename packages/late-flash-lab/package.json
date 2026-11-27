@@ -1,0 +1,14 @@
+{
+  "name": "late-flash-lab",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "晚到者不补历史闪动数：进门快照（15 字节）与增量（4 字节）的同步实验",
+  "scripts": {
+    "test": "node --test",
+    "preview": "node src/preview.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
